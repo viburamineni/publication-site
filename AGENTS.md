@@ -1,7 +1,7 @@
 # Rules for Future Coding Agents
 
 - Preserve Astro static rendering and the GitHub-built Cloudflare Workers Static Assets deployment. Ordinary reader loads must never contact Contentful or invoke Worker code.
-- Use only free services already in the documented architecture. Never add billing, trials, databases, hosted search, tracking, ads, or AI generation.
+- Use only free services already in the documented architecture. Never add billing, trials, databases, hosted search, ads, or AI generation. The only exception to the no-tracking rule is Cloudflare’s automatically injected browser performance beacon on `worldwideadvocate.com`. Keep its data endpoint same-origin.
 - Never expose Contentful tokens, management credentials, preview secrets, or deploy hooks in browser code, Git, logs, or documentation.
 - Keep the Zod normalization boundary and fail builds on invalid or unresolved content.
 - Render only the explicit Rich Text allowlist. Never add arbitrary HTML, script, iframe, or unsafe URL rendering.

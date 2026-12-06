@@ -1,5 +1,7 @@
 ---
 import '../styles/global.css';
+import avaraUrl from '../assets/fonts/avara-bold.woff2?url';
+import chomskyUrl from '../assets/fonts/Chomsky.woff2?url';
 import SiteHeader from '../components/layout/SiteHeader.astro';
 import SiteFooter from '../components/layout/SiteFooter.astro';
 import { publication } from '../contentful/data';
@@ -41,6 +43,12 @@ const socialImage = image ? new URL(image, Astro.site).toString() : undefined;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
+    <link rel="preload" href={chomskyUrl} as="font" type="font/woff2" crossorigin="anonymous" />
+    {
+      type === 'article' && (
+        <link rel="preload" href={avaraUrl} as="font" type="font/woff2" crossorigin="anonymous" />
+      )
+    }
     <meta name="generator" content={Astro.generator} />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />

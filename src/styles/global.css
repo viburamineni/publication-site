@@ -1,15 +1,15 @@
 @font-face {
   font-family: 'Avara';
-  src: url('/fonts/avara-bold.woff2') format('woff2');
-  font-display: swap;
+  src: url('../assets/fonts/avara-bold.woff2') format('woff2');
+  font-display: optional;
   font-style: normal;
   font-weight: 700;
 }
 
 @font-face {
   font-family: 'Chomsky';
-  src: url('/fonts/Chomsky.woff2') format('woff2');
-  font-display: swap;
+  src: url('../assets/fonts/Chomsky.woff2') format('woff2');
+  font-display: optional;
   font-style: normal;
   font-weight: 400;
 }
